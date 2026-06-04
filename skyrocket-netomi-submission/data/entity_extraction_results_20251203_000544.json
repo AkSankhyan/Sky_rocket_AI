@@ -1,0 +1,394 @@
+{
+  "total_texts": 50,
+  "entity_types_found": 8,
+  "total_entities": 85,
+  "entity_counts": {
+    "ORDER_ID": 35,
+    "PRODUCT_NAME": 10,
+    "PHONE": 10,
+    "WEBSITE": 6,
+    "ACCOUNT_ID": 8,
+    "LOCATION": 12,
+    "DATE": 3,
+    "WEBSITE_URL": 1
+  },
+  "examples": {
+    "ORDER_ID": [
+      "{{Order Number}}"
+    ],
+    "PRODUCT_NAME": [
+      "puchase",
+      "several products",
+      "item {{Order Number}}",
+      "{{Online Order Interaction}}"
+    ],
+    "PHONE": [
+      "{{Customer Support Phone Number}}"
+    ],
+    "WEBSITE": [
+      "{{Website URL}}"
+    ],
+    "ACCOUNT_ID": [
+      "{{Online Company Portal Info}}"
+    ],
+    "LOCATION": [
+      "customer support team",
+      "incorrect address",
+      "{{Online Order Interaction}}",
+      "correct address",
+      "website",
+      "Delivery Address",
+      "{{Website URL}}",
+      "{{Customer Support Hours}}",
+      "account settings"
+    ],
+    "DATE": [
+      "{{Customer Support Hours}}"
+    ],
+    "WEBSITE_URL": [
+      "{{Website URL}}"
+    ]
+  },
+  "extractions": [
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "puchase"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "WEBSITE",
+      "value": "{{Website URL}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ACCOUNT_ID",
+      "value": "{{Online Company Portal Info}}"
+    },
+    {
+      "type": "ACCOUNT_ID",
+      "value": "{{Online Company Portal Info}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "WEBSITE",
+      "value": "{{Website URL}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ACCOUNT_ID",
+      "value": "{{Online Company Portal Info}}"
+    },
+    {
+      "type": "LOCATION",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "LOCATION",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "LOCATION",
+      "value": "{{Customer Support Hours}}"
+    },
+    {
+      "type": "LOCATION",
+      "value": "{{Website URL}}"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ACCOUNT_ID",
+      "value": "{{Online Company Portal Info}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "WEBSITE",
+      "value": "{{Website URL}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ACCOUNT_ID",
+      "value": "{{Online Company Portal Info}}"
+    },
+    {
+      "type": "LOCATION",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "LOCATION",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "DATE",
+      "value": "{{Customer Support Hours}}"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "WEBSITE",
+      "value": "{{Website URL}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ACCOUNT_ID",
+      "value": "{{Online Company Portal Info}}"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "item {{Order Number}}"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ACCOUNT_ID",
+      "value": "{{Online Company Portal Info}}"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "WEBSITE",
+      "value": "{{Website URL}}"
+    },
+    {
+      "type": "DATE",
+      "value": "{{Customer Support Hours}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ACCOUNT_ID",
+      "value": "{{Online Company Portal Info}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "{{Online Order Interaction}}"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "DATE",
+      "value": "{{Customer Support Hours}}"
+    },
+    {
+      "type": "WEBSITE",
+      "value": "{{Website URL}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "PHONE",
+      "value": "{{Customer Support Phone Number}}"
+    },
+    {
+      "type": "WEBSITE_URL",
+      "value": "{{Website URL}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "ORDER_ID",
+      "value": "{{Order Number}}"
+    },
+    {
+      "type": "PRODUCT_NAME",
+      "value": "several products"
+    },
+    {
+      "type": "LOCATION",
+      "value": "correct address"
+    },
+    {
+      "type": "LOCATION",
+      "value": "incorrect address"
+    },
+    {
+      "type": "LOCATION",
+      "value": "website"
+    },
+    {
+      "type": "LOCATION",
+      "value": "account settings"
+    },
+    {
+      "type": "LOCATION",
+      "value": "Delivery Address"
+    },
+    {
+      "type": "LOCATION",
+      "value": "customer support team"
+    }
+  ]
+}
